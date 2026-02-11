@@ -1,4 +1,4 @@
-﻿# Lista de compras 10/022026
+﻿# Lista de compras 10/02/2026
 
 ## Doces
 - Kinder Bueno
